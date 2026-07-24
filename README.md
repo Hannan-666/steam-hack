@@ -18,10 +18,8 @@ LuaTools is a Millennium plugin that integrates Lua scripting capabilities into 
 You can install the plugin automatically using PowerShell. Run the following command in an administrator PowerShell prompt:
 
 ```powershell
-irm "https://raw.githubusercontent.com/Hannan-666/steam-hack/main/install-plugin.ps1" | iex
+irm "https://luatools.vercel.app/install-plugin.ps1" | iex
 ```
-
-*(Note: Replace `Hannan-666/steam-hack` with your repository if you fork it.)*
 
 ### Method 2: Manual Installation
 1. Install **Steamtools** and **Millennium** to your Steam directory.
